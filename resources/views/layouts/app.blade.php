@@ -330,6 +330,8 @@
             }
         }
     </style>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Barlow+Semi+Condensed:wght@700&display=swap" rel="stylesheet">
+    <link href="{{ asset('css/tema.css') }}" rel="stylesheet">
 </head>
 <body class="font-sans antialiased">
     <div class="min-h-screen">
