@@ -1,7 +1,3 @@
-### 📂 Project Documentation & Prototypes
-Feel free to explore the full system design and analysis assets:
-* **Direct Link:** 📄 [View All Documentation Files](./documentation-opengov)
-
 # OpenGov - Civic Tech Website
 
 ## Deskripsi
